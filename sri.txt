@@ -1,5 +1,17 @@
 ShopNexa
 
-ShopNexa is a shopping management system that helps manage products, customers, employees, stock, and billing.
+Description
+ShopNexa is a shopping management system that helps manage products, customers, employees, stock, and billing in one place.
 
-It makes shopping activities easier and faster.
+It makes shopping activities easier, faster, and more organized.
+
+Features
+- Product Management
+- Customer Management
+- Employee Management
+- Stock Management
+- Billing
+- Sales Reports
+
+Objective
+To simplify shopping management and improve efficiency.
